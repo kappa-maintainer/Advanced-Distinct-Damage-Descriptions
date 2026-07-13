@@ -4,12 +4,18 @@ repositories {
     // Other repositories described by default:
     // CleanroomMC: https://maven.cleanroommc.com
     maven {
-        name 'CurseMaven'
-        url 'https://curse.cleanroommc.com'
+        url = 'https://cursemaven.com'
     }
     maven {
-        name 'Modrinth'
-        url 'https://api.modrinth.com/maven'
+        url = 'https://maven.outlands.top/releases'
+    }
+    maven {
+        name = 'CurseMaven'
+        url = 'https://curse.cleanroommc.com'
+    }
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
     }
     mavenLocal() // Must be last for caching to work
 }
@@ -20,6 +26,8 @@ dependencies {
         compileOnly "com.cleanroommc:lwjglx:1.0.0"
     }
 
+    modImplementation 'curse.maven:distinct-damage-descriptions-403617:7743830'
+    implementation "top.outlands:diceroller4j:2.0.0"
     // Example - Dependency descriptor:
     // 'com.google.code.gson:gson:2.8.6' << group: com.google.code.gson, name:gson, version:2.8.6
     // 'group:name:version:classifier' where classifier is optional
